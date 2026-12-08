@@ -1,0 +1,130 @@
+@import '../styles/variables';
+@import '../styles/mixins';
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.header {
+  h1 {
+    font-size: $font-size-h1;
+    font-weight: 600;
+    color: $color-text-main;
+    margin-bottom: 4px;
+  }
+}
+
+.subtitle {
+  font-size: $font-size-small;
+  color: $color-text-muted;
+}
+
+.card {
+  background-color: $color-bg-surface;
+  padding: $spacing-md;
+  border-radius: $radius-md;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; // Две колонки
+  gap: 24px; // Отступ между полями
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  label {
+    font-size: $font-size-small;
+    color: $color-text-muted;
+  }
+
+  input {
+    @include input-base;
+    height: 40px;
+  }
+}
+
+// Поле с иконкой (для даты)
+.inputWithIcon {
+  position: relative;
+  display: flex;
+  align-items: center;
+
+  input {
+    width: 100%;
+    padding-right: 40px;
+  }
+
+  .icon {
+    position: absolute;
+    right: 12px;
+    color: $color-text-muted;
+    font-size: 16px;
+    pointer-events: none; // Чтобы клик проходил на инпут
+  }
+}
+
+// Поле с суффиксом (BYN)
+.inputWithSuffix {
+  position: relative;
+  display: flex;
+  align-items: center;
+
+  input {
+    width: 100%;
+    padding-right: 50px; // Отступ для текста "BYN"
+  }
+
+  .suffix {
+    position: absolute;
+    right: 12px;
+    color: $color-text-muted;
+    font-size: $font-size-small;
+    pointer-events: none;
+  }
+}
+
+// Стиль для read-only поля (Общая сумма)
+.readOnlyInput {
+  background-color: #F8FAFC; // Серый фон, как на макете
+  color: $color-text-main;
+  font-weight: 600; // Жирный текст для итоговой суммы
+}
+
+// --- Кнопки ---
+.actions {
+  display: flex;
+  justify-content: flex-end; // Прижимаем кнопки вправо
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.saveBtn {
+  @include button-base;
+  background-color: #3B82F6;
+  color: white;
+  border-radius: $radius-lg;
+  padding: 0 32px;
+  height: 44px;
+  font-weight: 500;
+
+  &:hover { background-color: #2563EB; }
+}
+
+.cancelBtn {
+  @include button-base;
+  background-color: white;
+  border: 1px solid $color-border;
+  color: $color-text-main;
+  border-radius: $radius-lg;
+  padding: 0 32px;
+  height: 44px;
+
+  &:hover { background-color: $color-bg-body; }
+}

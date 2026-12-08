@@ -86,9 +86,9 @@ export const Dashboard = () => {
   <h2>Быстрый доступ</h2>
   <div className={styles.actionsList}>
     <Link to="/debtors" className={styles.actionBtn}>Реестр должников</Link>
+    <Link to="/debtors/new" className={styles.actionBtn}>Добавить должника</Link>
     <Link to="/payments/new" className={styles.actionBtn}>Новый платеж</Link>
     <Link to="/payments/history" className={styles.actionBtn}>История платежей</Link>
-    <Link to="/debtors/new" className={styles.actionBtn}>Добавить должника</Link>
     <Link to="/payments/completed" className={styles.actionBtn}>Завершенные расчеты</Link>
     <Link to="/reports" className={styles.actionBtn}>Данные для статистики</Link>
     <Link to="/reports" className={styles.actionBtn}>Скачать отчет за месяц</Link>

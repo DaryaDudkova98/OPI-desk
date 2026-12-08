@@ -3,7 +3,6 @@ import { Breadcrumbs } from '../components/ui/breadcrumbs';
 import { Pagination } from '../components/ui/pagination';
 import styles from './historyPayments.module.scss';
 
-// Фейковые данные для таблицы
 const mockData = [
   { id: 1, date: '13.11.2026', fio: 'Горецкий А.В.', amount: '1 111,01 BYN', bank: 'Альфа-Банк', org: 'ООО «Объединенные сети»' },
   { id: 2, date: '12.10.2023', fio: 'Петрова А.С.', amount: '12 500,00 ₽', bank: 'Альфа-Банк', org: 'ООО «Хороший интернет»' },
@@ -28,9 +27,7 @@ export const HistoryPayments = () => {
         <p className={styles.subtitle}>Всего записей: 1 245</p>
       </div>
 
-      {/* Блок фильтров */}
       <div className={styles.filterCard}>
-        {/* Поле поиска */}
         <div className={styles.searchWrapper}>
           <svg className={styles.searchIcon} width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
             <circle cx="11" cy="11" r="8"></circle>
@@ -39,7 +36,6 @@ export const HistoryPayments = () => {
           <input type="text" placeholder="Поиск по ФИО..." className={styles.searchInput} />
         </div>
 
-        {/* Фильтры в ряд */}
         <div className={styles.filterRow}>
           <div className={styles.filterGroup}>
             <label>Дата платежа с</label>
@@ -63,14 +59,12 @@ export const HistoryPayments = () => {
           </div>
         </div>
 
-        {/* Кнопки */}
         <div className={styles.filterActions}>
           <button className={styles.applyBtn}>Применить</button>
           <button className={styles.resetBtn}>Сбросить</button>
         </div>
       </div>
 
-      {/* Таблица */}
       <div className={styles.tableCard}>
         <table className={styles.table}>
           <thead>
@@ -80,7 +74,7 @@ export const HistoryPayments = () => {
               <th>Сумма</th>
               <th>Наименование банка</th>
               <th>Наименование организации</th>
-              <th></th> {/* Колонка для иконки действий */}
+              <th></th>
             </tr>
           </thead>
           <tbody>
