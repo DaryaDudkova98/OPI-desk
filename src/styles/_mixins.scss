@@ -24,6 +24,7 @@
 }
 
 @mixin input-base {
+  box-sizing: border-box;
   width: 100%;
   padding: 10px 12px;
   font-family: $font-family-base;
@@ -31,7 +32,7 @@
   color: $color-text-main;
   background-color: $color-bg-surface;
   border: 1px solid $color-border;
-  border-radius: $radius-sm;
+  border-radius: $radius-md;
   outline: none;
   transition: border-color 0.2s ease;
 

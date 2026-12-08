@@ -1,0 +1,56 @@
+@import '../../styles/variables';
+@import '../../styles/mixins';
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: $color-bg-surface;
+  padding: 16px 24px;
+  border-radius: 40px;
+  margin-bottom: $spacing-md;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+  overflow-x: auto;
+  white-space: nowrap;
+  @include hide-scrollbar;
+}
+
+.homeIcon {
+  display: flex;
+  align-items: center;
+  color: $color-text-muted;
+  transition: color 0.2s;
+
+  &:hover {
+    color: #F59E0B
+  }
+}
+
+.itemWrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.separator {
+  color: #F59E0B;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.link {
+  text-decoration: none;
+  color: $color-text-muted;
+  font-size: $font-size-small;
+  transition: color 0.2s;
+
+  &:hover {
+    color: $color-primary;
+  }
+}
+
+.current {
+  color: $color-text-muted;
+  font-size: $font-size-small;
+  font-weight: 500;
+}
