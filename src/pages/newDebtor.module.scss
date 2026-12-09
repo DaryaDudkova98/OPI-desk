@@ -30,8 +30,8 @@
 
 .formGrid {
   display: grid;
-  grid-template-columns: 1fr 1fr; // Две колонки
-  gap: 24px; // Отступ между полями
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
 }
 
 .formGroup {
@@ -50,7 +50,6 @@
   }
 }
 
-// Поле с иконкой (для даты)
 .inputWithIcon {
   position: relative;
   display: flex;
@@ -66,11 +65,10 @@
     right: 12px;
     color: $color-text-muted;
     font-size: 16px;
-    pointer-events: none; // Чтобы клик проходил на инпут
+    pointer-events: none;
   }
 }
 
-// Поле с суффиксом (BYN)
 .inputWithSuffix {
   position: relative;
   display: flex;
@@ -78,7 +76,7 @@
 
   input {
     width: 100%;
-    padding-right: 50px; // Отступ для текста "BYN"
+    padding-right: 50px;
   }
 
   .suffix {
@@ -90,17 +88,15 @@
   }
 }
 
-// Стиль для read-only поля (Общая сумма)
 .readOnlyInput {
-  background-color: #F8FAFC; // Серый фон, как на макете
+  background-color: #F8FAFC;
   color: $color-text-main;
-  font-weight: 600; // Жирный текст для итоговой суммы
+  font-weight: 600;
 }
 
-// --- Кнопки ---
 .actions {
   display: flex;
-  justify-content: flex-end; // Прижимаем кнопки вправо
+  justify-content: flex-end;
   gap: 16px;
   margin-top: 8px;
 }

@@ -11,7 +11,6 @@ export const NewDebtor = () => {
         <p className={styles.subtitle}>ФИО: Иванов Иван Иванович</p>
       </div>
 
-      {/* Первая карточка: Персональные данные */}
       <div className={styles.card}>
         <div className={styles.formGrid}>
           <div className={styles.formGroup}>
@@ -25,7 +24,6 @@ export const NewDebtor = () => {
         </div>
       </div>
 
-      {/* Вторая карточка: Судебные и финансовые данные */}
       <div className={styles.card}>
         <div className={styles.formGrid}>
           <div className={styles.formGroup}>
@@ -36,7 +34,7 @@ export const NewDebtor = () => {
             <label>Дата исполнительного производства</label>
             <div className={styles.inputWithIcon}>
               <input type="text" defaultValue="06.03.2025" />
-              <span className={styles.icon}>📅</span> {/* Заглушка для иконки календаря */}
+              <span className={styles.icon}>📅</span>
             </div>
           </div>
 
@@ -80,7 +78,6 @@ export const NewDebtor = () => {
         </div>
       </div>
 
-      {/* Кнопки действий */}
       <div className={styles.actions}>
         <button className={styles.saveBtn}>Сохранить</button>
         <button className={styles.cancelBtn}>Отмена</button>
